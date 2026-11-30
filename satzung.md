@@ -4,104 +4,124 @@
 
 *innovativ - sozial - vereint*
 
-*(Stand Juni 2016)*
+*(Entwurf / Stand: …… 2026)*
 
 ## § 1 – Name, Sitz, Geschäftsjahr
 
-**(1)** Der Verein führt den Namen „Förderverein der Nordschule Neureut e.V.“ und wird in das Vereinsregister eingetragen.
+**(1)** Der Verein führt den Namen „Förderverein der Nordschule Neureut e. V.“ und ist in das Vereinsregister beim Amtsgericht Mannheim eingetragen.
 
-**(2)** Er hat den Sitz in 76149 Karlsruhe, Neureut.
+**(2)** Er hat seinen Sitz in 76149 Karlsruhe-Neureut.
 
 **(3)** Das Geschäftsjahr ist das Kalenderjahr vom 01. Januar bis 31. Dezember.
 
-## § 2 – Zweck des Vereins
+## § 2 – Zweck des Vereins, Gemeinnützigkeit
 
-**(1)** Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des § 51 der Abgabenverordnung. Er unterstützt die Schule in ihrer Bildungs- und Erziehungsaufgabe, insbesondere durch:
+**(1)** Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des Abschnitts „Steuerbegünstigte Zwecke“ der Abgabenordnung (AO). Zweck des Vereins ist die Förderung der Erziehung, Volks- und Berufsbildung einschließlich der Studentenhilfe (§ 52 Abs. 2 Nr. 7 AO).
 
-* **a.** Förderung des Gemeinschaftsgeistes aller am schulischen Leben Beteiligten
+**(2)** Der Satzungszweck wird insbesondere verwirklicht durch die ideelle und finanzielle Unterstützung der Nordschule Neureut in ihrer Bildungs- und Erziehungsaufgabe, unter anderem durch:
 
-* **b.** Unterstützung von Schülern bei der Teilnahme an schulischen Veranstaltungen
+* **a.** Förderung des Gemeinschaftsgeistes aller am schulischen Leben Beteiligten (Schülerinnen und Schüler, Eltern, Lehrkräfte sowie Ehemalige und Freunde der Schule),
 
-* **c.** Unterstützung der Nordschule bei Anschaffungen über die verfügbaren Haushaltsmittel hinaus.
+* **b.** Unterstützung bedürftiger Schülerinnen und Schüler bei der Teilnahme an schulischen Veranstaltungen (z. B. Schullandheimaufenthalte, Ausflüge),
 
-Dabei ist der Verein selbstlos tätig. Er verfolgt nicht in erster Linie eigenwirtschaftliche Zwecke.
+* **c.** Unterstützung der Nordschule bei Anschaffungen, Projekten und Veranstaltungen über die verfügbaren öffentlichen Haushaltsmittel hinaus.
 
-**(2)** Die Finanzmittel des Vereins, die sich aus Beiträgen, freiwilligen Zuwendungen, Erträgen des Vereinsvermögens und sonstigen Einnahmen zusammensetzen, dürfen nur für satzungsgemäße Zwecke verwendet werden. Die Mitglieder erhalten keine Zuwendungen aus Mitteln des Vereins.
+**(3)** Der Verein ist selbstlos tätig; er verfolgt nicht in erster Linie eigenwirtschaftliche Zwecke.
+
+**(4)** Mittel des Vereins dürfen nur für die satzungsmäßigen Zwecke verwendet werden. Die Mitglieder erhalten in ihrer Eigenschaft als Mitglieder keine Zuwendungen aus Mitteln des Vereins. Es darf keine Person durch Ausgaben, die dem Zweck des Vereins fremd sind, oder durch unverhältnismäßig hohe Vergütungen begünstigt werden.
 
 ## § 3 – Mitgliedschaft, Jahresbeitrag
 
-**(1)** Die Mitgliedschaft kann jede an der Verwirklichung der Vereinsziele interessierte natürliche oder juristische Person durch schriftliche Beitrittserklärung auch in elektronischer Form gegenüber dem Vorstand erwerben. Sie beginnt mit dem Zahlungseingang des ersten Mitgliedsbeitrags. Die Mitgliedschaft kann vom Vorstand verweigert werden.
+**(1)** Mitglied des Vereins kann jede an der Verwirklichung der Vereinsziele interessierte natürliche oder juristische Person werden. Der Aufnahmeantrag ist in Textform (z. B. schriftlich oder per E-Mail) an den Vorstand zu richten, der über die Aufnahme entscheidet. Die Mitgliedschaft beginnt mit dem Zahlungseingang des ersten Mitgliedsbeitrags.
 
-**(2)** Die Mitgliedschaft verpflichtet zur Zahlung des von der Mitgliederversammlung festzusetzenden Jahresbeitrags. Dieser ist jährlich im Voraus, spätestens zum 01.02. eines Kalenderjahres fällig. Eine anteilige Kürzung bei Eintritt während des Jahres erfolgt nicht.
+**(2)** Die Mitgliedschaft verpflichtet zur Zahlung des von der Mitgliederversammlung festgesetzten Jahresbeitrags. Dieser ist jährlich im Voraus, spätestens bis zum 01.02. eines Kalenderjahres fällig. Bei Eintritt während des laufenden Geschäftsjahres ist der volle Jahresbeitrag zu entrichten; eine anteilige Kürzung erfolgt nicht.
 
-**(3)** Die Mitgliedschaft wird beendet durch:
+**(3)** Die Mitgliedschaft endet durch:
 
-* **a.** Tod eines Mitglieds bzw. Erlöschen einer juristischen Person als Mitglied.
+* **a.** Tod eines Mitglieds bzw. Erlöschen einer juristischen Person,
 
-* **b.** Austritt, der nur schriftlich auch per Mail gegenüber dem Vorstand erklärt werden kann, wobei dieser jederzeit möglich ist.
+* **b.** Austritt, der jederzeit in Textform (z. B. schriftlich oder per E-Mail) gegenüber dem Vorstand erklärt werden kann,
 
-* **c.** Ausschluss durch den Vorstand, wenn ein Mitglied in grober Weise gegen die Vereinsinteressen verstößt oder ohne Grund für mindestens zwei Jahre die Beiträge nicht entrichtet hat.
+* **c.** Ausschluss durch Beschluss des Vorstands, wenn ein Mitglied in grober Weise gegen die Vereinsinteressen verstößt oder trotz zweimaliger Mahnung mit der Zahlung des Jahresbeitrags für mindestens zwei Jahre im Rückstand ist.
 
-**(4)** Eine Rückzahlung von Beiträgen bei Beendigung der Mitgliedschaft während des Jahres erfolgt nicht.
+**(4)** Bei Beendigung der Mitgliedschaft während des laufenden Geschäftsjahres erfolgt keine anteilige Rückzahlung bereits gezahlter Beiträge.
 
-**(5)** Im Falle des Ausschlusses kann das betroffene Mitglied binnen zwei Wochen nach Mitteilung des Ausschlusses hiergegen schriftlich beim Vorstand Einspruch einlegen. Über diesen entscheidet dann die nächste Mitgliederversammlung.
+**(5)** Gegen einen Ausschließungsbeschluss des Vorstands kann das betroffene Mitglied binnen zwei Wochen nach Zugang der Mitteilung in Textform beim Vorstand Einspruch einlegen. Über den Einspruch entscheidet die nächste ordentliche Mitgliederversammlung endgültig.
 
 ## § 4 – Organe des Vereins
 
-Die Vereinsorgane sind:
+Die Organe des Vereins sind:
 
 * **a.** die Mitgliederversammlung und
 
-* **b.** der Vorstand
+* **b.** der Vorstand.
 
 ## § 5 – Die Mitgliederversammlung
 
-**(1)** Die Mitgliederversammlung hat mindestens einmal im Jahr möglichst vor den Sommerferien stattzufinden. Sie ist ferner dann einzuberufen, wenn dies mindestens ein Drittel der Mitglieder schriftlich unter Angabe von Gründen beantragt.
+**(1)** Die ordentliche Mitgliederversammlung findet mindestens einmal jährlich, möglichst vor den Sommerferien, statt. Eine außerordentliche Mitgliederversammlung ist einzuberufen, wenn das Interesse des Vereins es erfordert oder wenn mindestens ein Drittel der Mitglieder dies in Textform unter Angabe des Zwecks und der Gründe beim Vorstand beantragt.
 
-**(2)** Die Mitgliederversammlung hat folgende Aufgaben:
+**(2)** Die Mitgliederversammlung ist insbesondere für folgende Aufgaben zuständig:
 
-* **a.** Festlegung, Änderung und Auslegung der Satzung
+* **a.** Entgegennahme der Jahresberichte des Vorstands und des Kassenprüfers,
 
-* **b.** Wahl und Entlastung des Vorstands
+* **b.** Entlastung des Vorstands,
 
-* **c.** Beschlussfassung über die Auflösung
+* **c.** Wahl und Abberufung der Mitglieder des Vorstands sowie eines Kassenprüfers,
 
-* **d.** Festlegung der Höhe des Mitgliedsbeitrags
+* **d.** Festsetzung der Höhe und Fälligkeit des Jahresbeitrags,
 
-* **e.** Entscheidung in allen sonstigen Punkten, die die Erfüllung des Vereinszwecks betreffen.
+* **e.** Beschlussfassung über Satzungsänderungen und die Auflösung des Vereins,
 
-**(3)** Der Vorstand beruft die Mitgliederversammlung unter Angabe der Tagesordnung durch Veröffentlichung in den „Neureuter Nachrichten“ und durch schriftliche Einladung spätestens in der dritten Woche vor dem Termin ein. Der Vorstand bestimmt die Tagesordnung. Jedes Mitglied kann bis spätestens eine Woche vor dem Termin schriftlich ihre Ergänzung beantragen.
+* **f.** Entscheidung über Einsprüche gegen den Ausschluss von Mitgliedern,
 
-**(4)** Die Beschlussfassung erfolgt – außer bei Satzungsänderung und Auflösung – mit einfacher Mehrheit. Über die Art der Abstimmung entscheidet der Vorstand; Wahlen erfolgen jedoch – wenn nicht einstimmig durch Handzeichen – schriftlich durch Stimmzettel.
+* **g.** Entscheidung in allen sonstigen Angelegenheiten von grundsätzlicher Bedeutung, die ihr vom Vorstand vorgelegt werden.
 
-**(5)** Über jede Versammlung ist ein Protokoll zu fertigen, das vom Versammlungsleiter und vom Schriftführer zu unterzeichnen ist.
+**(3)** Der Vorstand beruft die Mitgliederversammlung unter Angabe der Tagesordnung mindestens drei Wochen vor dem Termin in Textform (per E-Mail an die zuletzt vom Mitglied mitgeteilte E-Mail-Adresse oder postalisch, sofern keine E-Mail-Adresse hinterlegt ist) ein. Zusätzlich kann eine Veröffentlichung in den „Neureuter Nachrichten“ erfolgen. Jedes Mitglied kann bis spätestens eine Woche vor dem Termin in Textform beim Vorstand eine Ergänzung der Tagesordnung beantragen.
+
+**(4)** Jede ordnungsgemäß einberufene Mitgliederversammlung ist ohne Rücksicht auf die Zahl der erschienenen Mitglieder beschlussfähig. Beschlüsse werden – außer bei Satzungsänderungen und der Auflösung des Vereins – mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst; Stimmenthaltungen bleiben außer Betracht. Wahlen erfolgen geheim durch Stimmzettel, sofern nicht die Versammlung einstimmig eine offene Abstimmung per Handzeichen beschließt.
+
+**(5)** Mitgliederversammlungen können nach Entscheidung des Vorstands als Präsenzveranstaltung, als hybride Veranstaltung (Präsenz mit Möglichkeit zur elektronischen Teilnahme) oder als rein virtuelle Versammlung im Wege der elektronischen Kommunikation durchgeführt werden.
+
+**(6)** Über jede Mitgliederversammlung ist ein Protokoll anzufertigen, das vom Versammlungsleiter und vom Protokollführer (Schriftführer) zu unterzeichnen ist.
 
 ## § 6 – Der Vorstand
 
-**(1)** Der Vorstand besteht aus mindestens drei Personen (Vorsitz, stellvertretendem Vorsitz, Kassenwart) und einem Beirat aus mindestens zwei Personen. Über die Zahl der Vorstandsmitglieder entscheidet die Mitgliederversammlung bei der Bestellung des Vorstands.
+**(1)** Der Vorstand besteht aus:
 
-Der jeweilige Schulleiter gehört kraft Amtes als Beirat dem Vorstand an, unabhängig von seiner Mitgliedschaft. Um Interessenkollisionen auszuschließen, besitzt er kein Stimmrecht.
+* **a.** dem geschäftsführenden Vorstand mit mindestens drei gewählten Personen (Vorsitzender, stellvertretender Vorsitzender, Kassenwart; optional Schriftführer) sowie
 
-Der Elternbeiratsvorsitzende gehört ebenfalls als Beirat dem Vorstand an. Sofern der Elternbeiratsvorsitzende Mitglied des Vereins ist, ist er als Vorstand wählbar im Sinne von Ziffer (2) und besitzt Stimmrecht, andernfalls nicht.
+* **b.** einem Beirat aus mindestens zwei Personen. Über die genaue Zahl der zu wählenden Vorstands- und Beiratsmitglieder entscheidet die Mitgliederversammlung bei der Wahl.
 
-**(2)** Dem Vorstand können – soweit vorstehend unter (1) nichts anderes bestimmt ist – nur Vereinsmitglieder angehören. Er wird von der Mitgliederversammlung für jeweils zwei Jahre gewählt, die Wiederwahl ist zulässig.
+Die jeweilige Schulleitung der Nordschule Neureut gehört dem Vorstand kraft Amtes als Beirat an, unabhängig von einer Vereinsmitgliedschaft. Um Interessenkollisionen auszuschließen, besitzt sie kein Stimmrecht.
 
-**(3)** Der Vorstand führt die Geschäfte des Vereins. Gesetzliche Vertreter im Sinne des § 26 BGB sind der Vorsitzende und der gleichberechtigte Stellvertreter. Jeder ist für sich allein vertretungsberechtigt.
+Die/der jeweilige Elternbeiratsvorsitzende der Nordschule Neureut gehört dem Vorstand ebenfalls als Beirat an. Sofern sie/er Mitglied des Vereins ist, ist sie/er als reguläres Vorstandsmitglied im Sinne von Absatz (2) wählbar und besitzt Stimmrecht, andernfalls gehört sie/er dem Beirat ohne Stimmrecht an.
 
-**(4)** Rechtshandlungen mit einem Gegenstandswert von mehr als € 500 bedürfen der Zustimmung des Vorstands, von mehr als € 1000 der Mitgliederversammlung.
+**(2)** Dem Vorstand können – soweit vorstehend unter (1) nichts anderes bestimmt ist – nur Vereinsmitglieder angehören. Er wird von der Mitgliederversammlung für die Dauer von jeweils zwei Jahren gewählt; die Wiederwahl ist zulässig. **Solange kein neuer Vorstand gewählt wurde, bleibt der alte Vorstand bis zur Neuwahl eines neuen Vorstands geschäftsführend im Amt.** Scheidet ein Mitglied des Vorstands während der laufenden Amtsperiode aus, kann der Vorstand für die restliche Amtsdauer des Ausgeschiedenen ein Ersatzmitglied berufen (Kooptation).
 
-**(5)** Der Vorstand entscheidet durch Beschluss in Sitzungen, zu denen der Vorsitzende mit Wochenfrist einlädt. Die Vorstandsbeschlüsse werden mit einfacher Mehrheit gefasst. Der Vorstand ist beschlussfähig, wenn mindestens 3 Mitglieder anwesend sind.
+**(3)** Gesetzliche Vertreter des Vereins im Sinne des § 26 BGB sind der Vorsitzende und der stellvertretende Vorsitzende. Jeder von ihnen ist für sich allein vertretungsberechtigt.
+
+**(4)** Im Innenverhältnis bedürfen Rechtshandlungen und Ausgaben mit einem Gegenstandswert von mehr als 500 € der vorherigen Zustimmung des Vorstands. Ausgaben mit einem Gegenstandswert von mehr als 2.500 € im Einzelfall bedürfen der Zustimmung der Mitgliederversammlung, sofern sie nicht bereits durch einen von der Mitgliederversammlung genehmigten Haushaltsplan abgedeckt sind.
+
+**(5)** Der Vorstand entscheidet durch Beschluss in Sitzungen, zu denen der Vorsitzende – bei dessen Verhinderung der stellvertretende Vorsitzende – mit einer Frist von mindestens einer Woche in Textform einlädt. Vorstandssitzungen können auch virtuell (z. B. per Videokonferenz) oder Beschlüsse im Umlaufverfahren in Textform gefasst werden, sofern kein Vorstandsmitglied diesem Verfahren widerspricht. Der Vorstand ist beschlussfähig, wenn mindestens drei Vorstandsmitglieder, darunter mindestens zwei gewählte Mitglieder des geschäftsführenden Vorstands, anwesend sind. Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefasst; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+
+**(6)** Der Vorstand kann sich eine Geschäftsordnung geben und Aufgabenbereiche (wie z. B. Schriftführung oder Öffentlichkeitsarbeit) intern verteilen.
 
 ## § 7 – Satzungsänderung
 
-Zu einer Satzungsänderung ist eine Mehrheit von drei Vierteln der bei Beschlussfassung anwesenden Mitglieder erforderlich.
+**(1)** Zu einer Satzungsänderung ist eine Mehrheit von drei Vierteln der bei der Beschlussfassung abgegebenen gültigen Stimmen erforderlich. Ein Antrag auf Satzungsänderung muss mit der Einladung zur Mitgliederversammlung im Wortlaut bekannt gegeben werden.
 
-## § 8 – Auflösung
+**(2)** Satzungsänderungen, die von Aufsichts-, Gerichts- oder Finanzbehörden aus formalen Gründen verlangt werden, kann der Vorstand von sich aus vornehmen. Diese Satzungsänderungen müssen allen Vereinsmitgliedern alsbald in Textform mitgeteilt werden.
 
-**(1)** Die Auflösung des Vereins ist zu vollziehen, wenn dies von einer Mehrheit von zwei Dritteln sämtlicher Mitglieder beschlossen wird.
+## § 8 – Auflösung und Vermögensbindung
 
-**(2)** Bei der Auflösung des Vereins wird dessen Vermögen von der Nordschule entsprechend dem oben beschriebenen Vereinszweck verwendet.
+**(1)** Die Auflösung des Vereins kann nur in einer eigens zu diesem Zweck einberufenen Mitgliederversammlung mit einer Mehrheit von drei Vierteln der abgegebenen gültigen Stimmen beschlossen werden.
 
-## § 9 – Inkrafttreten
+**(2)** Bei Auflösung oder Aufhebung des Vereins oder bei Wegfall steuerbegünstigter Zwecke fällt das Vermögen des Vereins an die **Stadt Karlsruhe** (als Schulträger), die es unmittelbar und ausschließlich für gemeinnützige Zwecke – insbesondere zur Förderung von Bildung und Erziehung an der Nordschule Neureut – zu verwenden hat.
 
-Diese Satzung ist von der Mitgliederversammlung am 08.06.2016 beschlossen worden und am gleichen Tag in Kraft getreten.
+## § 9 – Datenschutz
+
+Zur Erfüllung der Zwecke und Aufgaben des Vereins werden unter Beachtung der Vorgaben der EU-Datenschutz-Grundverordnung (DSGVO) und des Bundesdatenschutzgesetzes (BDSG) personenbezogene Daten über persönliche und sachliche Verhältnisse der Mitglieder im Verein verarbeitet.
+
+## § 10 – Inkrafttreten
+
+Diese Satzung wurde von der Mitgliederversammlung am …… 2026 beschlossen und tritt mit der Eintragung in das Vereinsregister in Kraft.
