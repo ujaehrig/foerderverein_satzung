@@ -62,11 +62,11 @@ Die Organe des Vereins sind:
 
 **(2)** Die Mitgliederversammlung ist insbesondere für folgende Aufgaben zuständig:
 
-* **a.** Entgegennahme der Jahresberichte des Vorstands und des Kassenprüfers,
+* **a.** Entgegennahme der Jahresberichte des Vorstands,
 
 * **b.** Entlastung des Vorstands,
 
-* **c.** Wahl und Abberufung der Mitglieder des Vorstands sowie eines Kassenprüfers,
+* **c.** Wahl und Abberufung der Mitglieder des Vorstands,
 
 * **d.** Festsetzung der Höhe und Fälligkeit des Jahresbeitrags,
 
@@ -88,7 +88,7 @@ Die Organe des Vereins sind:
 
 **(1)** Der Vorstand besteht aus:
 
-* **a.** dem geschäftsführenden Vorstand mit mindestens drei gewählten Personen (Vorsitzender, stellvertretender Vorsitzender, Kassenwart; optional Schriftführer) sowie
+* **a.** dem geschäftsführenden Vorstand mit mindestens drei gewählten Personen (Vorsitzender, stellvertretender Vorsitzender, Kassenwart) sowie
 
 * **b.** einem Beirat aus mindestens zwei Personen. Über die genaue Zahl der zu wählenden Vorstands- und Beiratsmitglieder entscheidet die Mitgliederversammlung bei der Wahl.
 
